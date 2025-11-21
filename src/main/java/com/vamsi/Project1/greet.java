@@ -7,6 +7,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class greet {
     @RequestMapping("/")
     public String greets(){
-        return "Hello Vamsi, Your new project is started";
+        return "Hello Vamsi, Your new project is started, ohoo";
     }
 }
